@@ -1,36 +1,5 @@
 # Azure/ Entra ID Homelab
 
-***The employee identity lifecycle***
-
-1. Joiner – User onboarding
-   
-    Import 20 cybersecurity contractors using a CSV file and PowerShell automation.
-    
-3. Identity organization
-
-    Create dynamic groups based on department and job title.
-    
-5. Access provisioning
-   
-    Assign administrative roles and permissions based on job responsibilities.
-    
-7. Privileged access management
-   
-    Configure PIM, eligibility, activation requirements, and temporary access.
-    
-9. Application provisioning
-    
-    Create enterprise applications and automate application assignments.
-    
-11. Access governance
-    
-    Review group memberships and application access, approve or deny access.
-    
-13. Leaver – User offboarding
-    
-    Remove permissions, revoke sessions, disable accounts, and remove identities.
-
-    ___
 
 # **Activity 1: Bulk user onboarding and automation**
 
@@ -104,7 +73,6 @@ Record:
 - Test accounts created.
 - Features available or unavailable.
 
-0
 
 
 ---
@@ -119,6 +87,13 @@ create:
 
 - Cybersecurity Contractors
 - IAM Staff
+
+
+<img width="1366" height="886" alt="1  New Group - IAM Staff" src="https://github.com/user-attachments/assets/29495024-2b21-4de8-bd44-6ad80b5482c9" />
+
+<img width="1322" height="925" alt="2  New Group - Cyber Security Contracters" src="https://github.com/user-attachments/assets/a619b137-8398-43e5-b800-4ae04134b2ea" />
+
+
 
 The rules use employee attributes such as:
 
@@ -140,8 +115,13 @@ For example, users whose job titles start with IAM or Identity can automatically
 
 Then check the group membership and audit logs to verify that the users were added dynamically.
 
+
 ***Step 1: Create your CSV file***
 Open Excel or Google Sheets and create these columns:
+
+
+Example:
+
 displayName,userPrincipalName,department,jobTitle
 
 James Carter,james.carter@yourtenant.onmicrosoft.com,Security Operations,SOC Analyst
@@ -177,10 +157,6 @@ Once you've successfully created users manually, repeat the process using Micros
 
 Install the SDK:
 
-"Install-Module Microsoft.Graph -Scope CurrentUser"
-
-More Steps....
-
 ***Step 5: Verify onboarding***
 1. Go to Users → All users.
 2. Search for each account.
@@ -188,13 +164,7 @@ More Steps....
 4. Confirm the accounts are enabled.
 5. Review the audit logs for user creation events.
 
-GitHub screenshots:
-- 01-contractor-csv.png (use fake data)
-- 02-bulk-user-creation.png
-- 03-created-users.png
-- 04-user-properties.png
-- 05-powershell-results.png
-Verification: Your fictional users exist, have the correct attributes, and can be found in the tenant.
+
 
 ---
 
@@ -216,10 +186,12 @@ Instead of manually adding every SOC analyst to a SOC group, Entra ID can evalua
 For a group containing all your cybersecurity contractors, you could use:
 
 (user.department -eq "Security Operations")
+<img width="1002" height="647" alt="4  Dynamic Membership Rules - Cyber Security Contractors" src="https://github.com/user-attachments/assets/d83bafab-47f9-426c-8bc7-c51aba85a09c" />
 
 For your IAM group, use:
 
 (user.department -eq "Identity and Access Management")
+<img width="1487" height="671" alt="3  Dynamic Membership Rules - IAM Staff" src="https://github.com/user-attachments/assets/6c776118-be1e-400b-a62e-f461f6bffb03" />
 
 You could also create a broader group using multiple departments:
 
@@ -244,14 +216,6 @@ Step 4: Test automatic membership
 6. Confirm that the user is removed from the SOC group.
 This is a great demonstration of automated identity management.
 
-GitHub screenshots:
-- 01-dynamic-group-created.png
-- 02-dynamic-rule.png
-- 03-group-members.png
-- 04-membership-change.png
-Verification: Changing a user's attributes automatically changes their group membership.
-
-Licensing note: Dynamic membership generally requires Entra ID P1 or an applicable qualifying license.
 
 ---
 
