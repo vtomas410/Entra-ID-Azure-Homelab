@@ -231,6 +231,7 @@ This is a great demonstration of automated identity management.
    - Remove member from group
    - Add application assignment
    - Update user properties
+<img width="1543" height="640" alt="1  Audit Logs - Alexander Long" src="https://github.com/user-attachments/assets/1a741bb6-1c15-4e03-bc48-009f9cbd0ff1" />
 
 **Step 2: Investigate a user creation event**
 1. Find an event associated with one of your newly created users.
@@ -252,58 +253,6 @@ This is a great demonstration of automated identity management.
 Look at:
 <img width="532" height="350" alt="Screenshot 2026-11-08 at 9 43 41 AM" src="https://github.com/user-attachments/assets/a5cc7a19-fd0b-4061-aa71-9030b2e3e342" />
 
-**Step 4: Generate test activity**
-Using a test account:
-1. Sign in successfully.
-2. Sign out.
-3. Attempt a login with an intentionally incorrect password.
-4. Sign in successfully again.
-5. Return to sign-in logs.
-6. Compare the successful and failed events.
-
-Don't repeatedly guess passwords or deliberately lock out accounts.
-
-**Step 5: Write a SOC investigation report**
-Create a report in GitHub:
-
-Investigation: Failed Sign-In Activity
-
-Account: test.soc@yourtenant.onmicrosoft.com
-
-Event:
-Failed sign-in attempt
-
-Time:
-[Insert observed timestamp]
-
-Source IP:
-[Insert observed IP]
-
-Application:
-[Insert observed application]
-
-Result:
-[Insert observed result]
-
-Investigation:
-[Explain what the logs show]
-
-Conclusion:
-[Explain whether the activity was expected or suspicious]
-
-Recommended action:
-[Explain what you would do next]
-
-Don't label activity malicious just because a login failed. Explain what the evidence supports.
-
-**GitHub screenshots:**
-- 01-audit-logs.png
-- 02-user-creation-event.png
-- 03-successful-signin.png
-- 04-failed-signin.png
-- 05-signin-details.png
-
----
 
 # Module 5 — Group ownership and administrative units
 
