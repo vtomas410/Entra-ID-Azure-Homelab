@@ -34,7 +34,7 @@ Tools used:
 
 Use a fictional company name such as:
 
-`Blue Ridge Cybersecurity (Tomas Home Lab)`
+`Tomas Home Lab`
 
 Your lab will simulate an organization with these departments:
 
@@ -154,8 +154,6 @@ Repeat for your remaining accounts if the CSV didn't populate all attributes.
 
 ***Step 4: Automate onboarding with PowerShell***
 Once you've successfully created users manually, repeat the process using Microsoft Graph PowerShell.
-
-Install the SDK:
 
 ***Step 5: Verify onboarding***
 1. Go to Users → All users.
