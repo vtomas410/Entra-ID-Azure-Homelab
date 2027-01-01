@@ -205,7 +205,8 @@ Use the rule editor's text mode if necessary.
 4. Create the group.
 5. Open the group and check its membership.
 6. Allow time for membership processing.
-Step 4: Test automatic membership
+
+**Step 4: Test automatic membership**
 1. Open a fictional user's profile.
 2. Change their department from Security Operations to Cloud Security.
 3. Save.
@@ -219,7 +220,7 @@ This is a great demonstration of automated identity management.
 
 # Module 4 — Audit logs and sign-in investigations
 
-**Objective:** Learn how to investigate identity activity. This is one of the most important modules for your future SOC analyst transition.
+**Objective:** Learn how to investigate identity activity.
 
 **Step 1: Open audit logs**
 1. Go to Entra ID → Monitoring & health → Audit logs.
