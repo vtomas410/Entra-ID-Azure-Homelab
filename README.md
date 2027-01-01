@@ -267,6 +267,8 @@ Objective: Learn how an organization delegates administrative responsibility wit
 6. Save.
 7. Return to the group and verify the owner appears.
 
+<img width="1538" height="680" alt="1  Select Owner of group" src="https://github.com/user-attachments/assets/d65b4c71-4ac3-4053-900e-692e5ba60adf" />
+
 
 **Why this matters:** A group owner can help manage group membership without needing to be a Global Administrator.
 **Part B: Create an administrative unit**
