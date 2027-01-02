@@ -291,7 +291,8 @@ Objective: Learn how an organization delegates administrative responsibility wit
 5. Select a test administrator.
 6. Review the scope.
 7. Complete the assignment.
-For a practical exercise, investigate which administrative tasks that role can perform within the unit and which tasks it cannot perform elsewhere.
+
+<img width="1898" height="393" alt="4  Add assignments to roles and admin" src="https://github.com/user-attachments/assets/5d699c76-5a29-4443-849d-80a8112de3c6" />
 
 
 
