@@ -280,6 +280,8 @@ Objective: Learn how an organization delegates administrative responsibility wit
 6. Add your SOC test users as members.
 7. Review and create the administrative unit.
 
+<img width="1140" height="902" alt="3  Roles and admins" src="https://github.com/user-attachments/assets/84947b3c-8f8f-456c-936c-0e295b116878" />
+
    
 **Part C: Assign a scoped role**
 1. Open the administrative unit.
@@ -291,14 +293,8 @@ Objective: Learn how an organization delegates administrative responsibility wit
 7. Complete the assignment.
 For a practical exercise, investigate which administrative tasks that role can perform within the unit and which tasks it cannot perform elsewhere.
 
-**GitHub screenshots:**
-- 01-group-owner.png
-- 02-administrative-unit.png
-- 03-administrative-unit-members.png
-- 04-scoped-role-assignment.png
 
 
-Verification: You can identify the group owner, the administrative unit members, and the scope of the delegated role.
 
 ---
 
